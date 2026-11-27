@@ -105,4 +105,4 @@ Sur cette même machine, activer le JIT de 3.14 ralentissait les deux boucles de
 
 ## Auteur
 
-**Sana Massaly**, Direction Technique chez Save Finance Digital, fondateur de Tektriom (Dakar, Sénégal).
+**Sana Massaly**, Direction Systemes d'informations chez Save Finance Digital, fondateur de Tektriom (Dakar, Sénégal).
